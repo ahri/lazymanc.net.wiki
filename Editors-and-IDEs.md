@@ -1,3 +1,13 @@
+## Quick-start
+1. Install [VSCode](https://code.visualstudio.com/)
+2. Install dependencies: `stack install intero QuickCheck stack-run`
+3. Install VSCode `haskelly` plugin
+4. Create a new Stack project somewhere: `stack new ProjectName`
+5. Open up the `ProjectName` dir in VSCode
+
+
+## General editor support
+
 Editors may need dependencies, so install via `stack install PACKAGE` where package might be one or more of:
 * `ghc-mod` or `hsdev` (both backends, so you likely only need one of these, prefer `ghc-mod`)
 * `hlint`
