@@ -7,6 +7,7 @@ First, install Stack:
 * Windows
     1. Install [Scoop](http://scoop.sh/): (in PowerShell) `iex (new-object net.webclient).downloadstring('https://get.scoop.sh')`
     2. Install Stack: `scoop install stack`
+    3. Add `%USERPROFILE%\AppData\Roaming\local\bin` to your system `PATH` environment variable
 
 Then, get set up:
 
