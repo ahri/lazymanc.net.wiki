@@ -25,3 +25,7 @@ Then, based on the editor you want to use, do the following:
 * Sublime: install plugin `SublimeHaskell`
 * IntelliJ: install plugin `HaskForce`
 * (Neo)Vim: `curl -L https://git.io/haskell-vim-now | bash` (overwrites your custom .vimrc and takes approx. 1 million years to complete...)
+
+## IHaskell
+
+Yet another option is using [Jupyter](https://jupyter.org/) notebooks using the IHaskell kernel. You can take notes along Haskell scripts like in this [demo notebook](https://nbviewer.jupyter.org/github/gibiansky/IHaskell/blob/master/notebooks/IHaskell.ipynb). You can find installation instructions [here](https://github.com/gibiansky/IHaskell#installation).
