@@ -1,0 +1,14 @@
+First, install Stack:
+
+* Linux/MacOS (it is available from apt/brew/etc. if you prefer)
+    1. Install [Nix](https://nixos.org/nix/): `curl https://nixos.org/nix/install | sh && . $HOME/.nix-profile/etc/profile.d/nix.sh`
+    2. Install Stack: `nix-env -i stack`
+
+* Windows
+    1. Install [Scoop](http://scoop.sh/): (in PowerShell) `iex (new-object net.webclient).downloadstring('https://get.scoop.sh')`
+    2. Install Stack: `scoop install stack`
+
+Then, get set up:
+
+1. Setup Haskell: `stack setup` (this takes a while, so go and make some coffee!)
+2. Validate that GHCi works: `stack ghci`, then `:quit` to leave
