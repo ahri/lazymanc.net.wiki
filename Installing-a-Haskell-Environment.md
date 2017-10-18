@@ -1,6 +1,6 @@
 First, install Stack:
 
-* Linux/MacOS (it is available from apt/brew/etc. if you prefer)
+* Linux/MacOS (it is available from apt/brew/etc. if you prefer, but these are sometimes very old)
     1. Install [Nix](https://nixos.org/nix/): `curl https://nixos.org/nix/install | sh && . $HOME/.nix-profile/etc/profile.d/nix.sh`
     2. Install Stack: `nix-env -i stack`
 
