@@ -1,7 +1,7 @@
 ## Quick-start
 1. Install [VSCode](https://code.visualstudio.com/)
 2. Install dependencies: `stack install intero QuickCheck stack-run`
-3. Install VSCode `haskelly` plugin
+3. Install VSCode `Haskelly` plugin
 4. Create a new Stack project somewhere: `stack new ProjectName`
 5. Open up the `ProjectName` dir in VSCode
 
@@ -21,7 +21,7 @@ Then, based on the editor you want to use, do the following:
     * `haskell-ghc-mod`
     * `ide-haskell`
     * `autocomplete-haskell`
-* VSCode: install plugin `haskelly`
+* VSCode: install plugin `Haskelly`
 * Sublime: install plugin `SublimeHaskell`
 * IntelliJ: install plugin `HaskForce`
 * (Neo)Vim: `curl -L https://git.io/haskell-vim-now | bash` (overwrites your custom .vimrc and takes approx. 1 million years to complete...)
