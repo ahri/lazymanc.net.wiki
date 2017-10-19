@@ -17,11 +17,17 @@ Editors may need dependencies, so install via `stack install PACKAGE` where pack
 * `hoogle`
 
 Then, based on the editor you want to use, do the following:
-* Atom: install plugins:
-    * `language-haskell`
-    * `haskell-ghc-mod`
-    * `ide-haskell`
-    * `autocomplete-haskell`
+* Atom:
+    1. install plugins:
+        * `language-haskell`
+        * `haskell-ghc-mod`
+        * `ide-haskell`
+        * `autocomplete-haskell`
+    2. Add to keybindings:
+        ```
+        'atom-text-editor[data-grammar~="haskell"]':
+          'f12': 'haskell-ghc-mod:go-to-declaration'
+        ```
 * VSCode: install plugin `Haskero`, for debugging support search for `Phoityne` and install that
 * Sublime: install plugin `SublimeHaskell`
 * IntelliJ: install plugin `HaskForce`
