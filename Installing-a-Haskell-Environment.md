@@ -1,3 +1,5 @@
+**Do not install the "Haskell Platform" - it is outdated and not at all a helpful start**
+
 First, install Stack:
 
 * Linux/MacOS (it is available from apt/brew/etc. if you prefer, but these are sometimes very old)
