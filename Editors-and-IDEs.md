@@ -1,6 +1,6 @@
 ## Quick-start
 1. Install [VSCode](https://code.visualstudio.com/)
-2. Install dependencies: `stack install intero hoogle hlint`
+2. Install dependencies: `stack install intero hoogle hlint` and `hoogle generate`
 3. Install VSCode `Haskero` and `haskell-linter` plugins
 4. Create a new Stack project somewhere: `stack new ProjectName`
 5. Open up the `ProjectName` dir in VSCode
