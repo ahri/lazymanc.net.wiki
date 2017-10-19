@@ -1,1 +1,1 @@
-Welcome to the lazymanc.net wiki!
+See the pages listing to the right ->
