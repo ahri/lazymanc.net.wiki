@@ -1,7 +1,7 @@
 ## Quick-start
 1. Install [VSCode](https://code.visualstudio.com/)
-2. Install dependencies: `stack install intero QuickCheck stack-run`
-3. Install VSCode `Haskero` plugin
+2. Install dependencies: `stack install intero hoogle hlint`
+3. Install VSCode `Haskero` and `haskell-linter` plugins
 4. Create a new Stack project somewhere: `stack new ProjectName`
 5. Open up the `ProjectName` dir in VSCode
 6. Note that you can use the Terminal within VSCode to run `stack ghci`
@@ -33,6 +33,7 @@ Then, based on the editor you want to use, do the following:
 * VSCode: install plugin `Haskero`, for debugging support search for `Phoityne` and install that
 * Sublime: install plugin `SublimeHaskell`
 * IntelliJ: install plugin `HaskForce`
+
 
 ## IHaskell
 
