@@ -1,5 +1,5 @@
 ## Quick-start
-1. Install [VSCode](https://code.visualstudio.com/)
+1. Install [VSCode](https://code.visualstudio.com/) (available in scoop if you `scoop bucket add extras` then `scoop install vscode`, and available in nix `nix-channel --update && nix-env -i vscode`)
 2. Install dependencies: `stack install intero hoogle hlint` and `hoogle generate`
 3. Install VSCode `Haskero` and `haskell-linter` plugins
 4. Create a new Stack project somewhere: `stack new ProjectName`
