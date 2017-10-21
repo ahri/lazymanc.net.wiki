@@ -20,7 +20,7 @@ Editors may need dependencies, so install via `stack install PACKAGE` where pack
 
 Then, based on the editor you want to use, do the following:
 * Atom:
-    1. install plugins:
+    1. Install plugins:
         * `language-haskell`
         * `haskell-ghc-mod`
         * `ide-haskell`
@@ -30,13 +30,16 @@ Then, based on the editor you want to use, do the following:
         'atom-text-editor[data-grammar~="haskell"]':
           'f12': 'haskell-ghc-mod:go-to-declaration'
         ```
-* VSCode: install plugin `Haskero`, for debugging support search for `Phoityne` and install that
-* Sublime: install plugin `SublimeHaskell`
+* VSCode: follow quick start instructions above, for debugging support search for `Phoityne` and install that
+* Sublime:
+    1. Install dependencies: `stack install hsdev`
+    2. Install Package Control via instructions on https://packagecontrol.io/
+    3. Install plugin `SublimeHaskell`
 * IntelliJ:
-    1. install dependencies `stack install stylish-haskell hlint ghc-mod hindent`
-    2. install plugin `HaskForce`
-    3. set `Settings -> Build, Execution, Deployment -> Haskell Compiler` to `Build with Stack`
-    4. configure in `Settings -> Other Settings -> Haskell Tools` - just use `Auto Find` on each 
+    1. Install dependencies: `stack install stylish-haskell hlint ghc-mod hindent`
+    2. Install plugin `HaskForce`
+    3. Set `Settings -> Build, Execution, Deployment -> Haskell Compiler` to `Build with Stack`
+    4. Configure in `Settings -> Other Settings -> Haskell Tools` - just use `Auto Find` on each 
 
 
 ## IHaskell
