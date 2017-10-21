@@ -32,7 +32,7 @@ Then, based on the editor you want to use, do the following:
         ```
 * VSCode: install plugin `Haskero`, for debugging support search for `Phoityne` and install that
 * Sublime: install plugin `SublimeHaskell`
-* IntelliJ: install plugin `HaskForce`
+* IntelliJ: install plugin `HaskForce`, install dependencies `stack install stylish-haskell hlint ghc-mod hindent`, configure in `Settings -> Other Settings -> Haskell Tools` and set `Settings -> Build, Execution, Deployment -> Haskell Compiler` to `Build with Stack`
 
 
 ## IHaskell
