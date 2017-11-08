@@ -18,3 +18,4 @@ Notes on discussion of chapters covered:
        ```
 3. Misc
     * Why is it `main :: IO ()` rather than `main :: IO Int` since programs return exit codes?
+        * Apparently [not all operating systems support this exit code convention](http://code.haskell.org/~dons/haskell-1990-2000/msg01990.html)
