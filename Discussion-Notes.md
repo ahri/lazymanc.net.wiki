@@ -16,4 +16,5 @@ Notes on discussion of chapters covered:
        ```haskell
        kessel 1 2 :: forall a. (Num a) => a
        ```
-3. Why is it `main :: IO ()` rather than `main :: IO Int` since programs return exit codes?
+3. Misc
+    * Why is it `main :: IO ()` rather than `main :: IO Int` since programs return exit codes?
