@@ -26,3 +26,10 @@ And given that `<$>` is infix for `fmap`...
 > (*3) <$> (+2) $ 5
 21
 ```
+
+### Swapping params for pointfree
+```haskell
+f s x = s ++ show x
+f s x = (++) s (show x)
+f = (. show) . (++)
+```
