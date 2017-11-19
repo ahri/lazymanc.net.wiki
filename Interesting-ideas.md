@@ -30,6 +30,6 @@ And given that `<$>` is infix for `fmap`...
 ### Swapping params for pointfree
 ```haskell
 f s x = s ++ show x
-f s x = (++) s (show x)
-f = (. show) . (++)
+f s x = (++) s (show x) -- switch to using prefix notation
+f = (. show) . (++) -- reverse calls using a composition section (. firstCall)
 ```
