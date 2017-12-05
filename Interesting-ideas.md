@@ -60,9 +60,7 @@ Back to `foldr`; the hidden base case, then, is that if the function passed to `
 
 This makes `foldr` useful to work on infinite lists (or other infinite `foldable`s of course), because your function can end the recursion, whereas in the case of `foldl` you lose control of recursion and an infinite structure will cause the runtime to stall.
 
-The downside of `foldr` is that your function ends up being applied in reverse, so the semantics differ in a potentially confusing manner!
-
-`foldl`, on the other hand is easier to reason about after writing your own recursion schemes, but its hidden downside is that the accumulator it's building up ends up as a (potentially long) list of thunks that have to be evaluated out, so they take up memory and will impact program performance in an unexpected way if that accumulator is only evaluated later. This is why `foldl'` exists in the `Data.List` package - to be used in preference to `foldl` as it strictly evaluates the accumulator and therefore the function, stopping thunks from building up.
+`foldl` has a couple of downsides even on non-infinite structures; it is applied in reverse so if you're building a new list from another list you'll have to concatenate due to those semantics if order matters, also the accumulator it's building up ends up as a (potentially long) nest of thunks that have to be evaluated out, so they take up memory and will impact program performance in an unexpected way if that accumulator is only evaluated later. This is why `foldl'` exists in the `Data.List` package - to be used in preference to `foldl` as it strictly evaluates the accumulator and therefore the function, stopping thunks from building up.
 
 So the guidance for which to use is:
   - `foldl'` if you know you need to traverse the whole structure
