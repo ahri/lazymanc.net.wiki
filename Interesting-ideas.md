@@ -33,3 +33,37 @@ f s x = s ++ show x
 f s x = (++) s (show x) -- switch to using prefix notation
 f = (. show) . (++)     -- reverse calls using a composition section (. firstCall)
 ```
+
+### Which way to fold?
+The most natural definition is the left fold:
+```haskell
+foldl :: (acc -> curr -> acc) -> acc -> [curr] -> acc
+foldl _ acc []        = acc
+foldl f acc (curr:xs) = foldl f (f acc curr) xs
+```
+
+While the right fold gives us a second, hidden, base case to end recursion:
+```haskell
+foldr :: (curr -> acc -> acc) -> acc -> [curr] -> acc
+foldr _ acc []        = acc
+foldr f acc (curr:xs) = f curr (foldr f acc xs)
+```
+This second case is hidden in Haskell's lazy nature; take the function (&&)
+```haskell
+(&&) :: Bool -> Bool -> Bool
+(&&) True True = True
+(&&) _ _       = False
+```
+If you try to evaluate `False && undefined` the runtime can pattern-match and arrive at the second definition (`= False`) just by evaluating the first argument to `(&&)`, this means it doesn't have to evaluate the second one, and because Haskell is a lazy language, it won't. So in this case you can't get a runtime error as `undefined` is never evaluated.
+
+Back to `foldr`; the hidden base case, then, is that if the function passed to `foldr` manages to return a value without evaluating the second argument, the recursion ends.
+
+This makes `foldr` useful to work on infinite lists (or other infinite `foldable`s of course), because your function can end the recursion, whereas in the case of `foldl` you lose control of recursion and an infinite structure will cause the runtime to stall.
+
+The downside of `foldr` is that your function ends up being applied in reverse, so the semantics differ in a potentially confusing manner!
+
+`foldl`, on the other hand is easier to reason about after writing your own recursion schemes, but its hidden downside is that the accumulator it's building up ends up as a (potentially long) list of thunks that have to be evaluated out, so they take up memory and will impact program performance in an unexpected way if that accumulator is only evaluated later. This is why `foldl'` exists in the `Data.List` package - to be used in preference to `foldl` as it strictly evaluates the accumulator and therefore the function, stopping thunks from building up.
+
+So the guidance for which to use is:
+  - `foldl'` if you know you need to traverse the whole structure
+  - `foldr` if you have an infinite structure to fold over with a way to exit before the heat death of the universe
