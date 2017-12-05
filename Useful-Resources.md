@@ -2,3 +2,5 @@
 * https://haskellweekly.news/ - new blog posts etc. about Haskell varying from simple to extremely complex
 * https://deque.blog/ - general programming quality blogs, with a focus on benefits of category theory, often using Haskell
 * https://qfpl.io/ - excellent quality blog posts on Haskell and Reflex
+* http://www.tweag.io/blog - practical industry posts on the cutting edge, lots of linear types
+* http://www.parsonsmatt.org/ - varied, practical posts on everyday Haskell usage
