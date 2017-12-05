@@ -63,5 +63,5 @@ This makes `foldr` useful to work on infinite lists (or other infinite `foldable
 `foldl` has a couple of downsides even on non-infinite structures; it is applied in reverse so if you're building a new list from another list you'll have to concatenate due to those semantics if order matters, also the accumulator it's building up ends up as a (potentially long) nest of thunks that have to be evaluated out, so they take up memory and will impact program performance in an unexpected way if that accumulator is only evaluated later. This is why `foldl'` exists in the `Data.List` package - to be used in preference to `foldl` as it strictly evaluates the accumulator and therefore the function, stopping thunks from building up.
 
 So the guidance for which to use is:
-  - `foldl'` if you know you need to traverse the whole structure
-  - `foldr` if you have an infinite structure to fold over with a way to exit before the heat death of the universe
+  - `foldl'` if you know you need to traverse the whole structure and need to do so in the most efficient way possible
+  - `foldr` if you have an infinite structure or you're generating a list - this is the implementation you should reach for
