@@ -5,3 +5,4 @@
 * https://qfpl.io/ - excellent quality blog posts on Haskell and Reflex
 * http://www.tweag.io/blog - practical industry posts on the cutting edge, lots of linear types
 * http://www.parsonsmatt.org/ - varied, practical posts on everyday Haskell usage
+* http://blog.sigfpe.com/ - can be summarised as a blog about category theory, using Haskell to illustrate points
