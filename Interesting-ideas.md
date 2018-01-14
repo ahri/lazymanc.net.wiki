@@ -82,4 +82,6 @@ In prose: you can control the order of execution through a choice of functor or 
 
 ### Functors
 
+#### Mapping morphisms
+
 If you have a category (type, data structure) and you provide a Functor instance for it, you're enabling people to write normal (understandable) functions and then use your `fmap` to promote (lift) them into your category.
