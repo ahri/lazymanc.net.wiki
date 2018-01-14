@@ -1,8 +1,10 @@
 ### Functions as lookups
 Functions are a generalisation of maps/dictionaries (and even lists of you consider the index to be a key!) and can be seen as "containers" (functors) for values.
 
+
 ### IO as a series of instructions
 `IO a` is a recipe to produce values of type `a`, which will be "cooked" only when evaluated via a program's `main :: IO ()`.
+
 
 ### Functors vs. function composition
 A function whose type has been applied to another type, i.e. `a -> b -> c` (kind `* -> *-> *`) becomes `Int -> b -> c` (kind `* -> *`) which means we can write a Functor instance for it, making it mappable - this already exists in GHC.Base on `((->) r)`. For example:
@@ -65,3 +67,14 @@ This makes `foldr` useful to work on infinite lists (or other infinite `foldable
 So the guidance for which to use is:
   - `foldl'` if you know you need to traverse the whole structure and need to do so in the most efficient way possible
   - `foldr` if you have an infinite structure or you're generating a list - this is the implementation you should reach for
+
+
+### Covariance and contravariance in functors
+
+First of all, remember that no function application is going on in the following description.
+
+Covariant functors of type `a` take a function `f` of type `a -> x`, so if the functor contains a function `g`, the `fmap` definition will compose the two functions in order: `f . g`.
+
+Contravariant functors of type `a` take a function `f` of type `x -> a`, so if the functor contains a function `g`, the `fmap` definition will compose the two functions in order: `g . f`.
+
+In prose: you can control the order of execution through a choice of functor or cofunctor, where in normal functors, when mapping, the supplied function wraps the existing one sat in the structure, and in cofunctors, when contramapping, the supplied function ends up being wrapped by the existing one.
