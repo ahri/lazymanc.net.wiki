@@ -78,3 +78,8 @@ Covariant functors of type `a` take a function `f` of type `a -> x`, so if the f
 Contravariant functors of type `a` take a function `f` of type `x -> a`, so if the functor contains a function `g`, the `fmap` definition will compose the two functions in order: `g . f`.
 
 In prose: you can control the order of execution through a choice of functor or cofunctor, where in normal functors, when mapping, the supplied function wraps the existing one sat in the structure, and in cofunctors, when contramapping, the supplied function ends up being wrapped by the existing one.
+
+
+### Functors
+
+If you have a category (type, data structure) and you provide a Functor instance for it, you're enabling people to write normal (understandable) functions and then use your `fmap` to promote (lift) them into your category.
