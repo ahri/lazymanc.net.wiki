@@ -1,6 +1,6 @@
 
 ## Group project
-- bombastic-hs only has basic logic, plenty of work to do
+- [bombastic-hs](http://github.com/ahri/bombastic-hs) only has basic logic, plenty of work to do
 	- refactoring since I wrote it before I knew any typeclasses
 	- UI
 		- CLI
