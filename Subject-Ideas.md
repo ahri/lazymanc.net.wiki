@@ -9,7 +9,7 @@
 	- Networking (client/server [WebSockets], p2p [WebRTC])
 
 ## Lenses
-- [lense over tea](https://artyom.me/lens-over-tea-1)
+- [lens over tea](https://artyom.me/lens-over-tea-1)
 - [close look blog](https://mmhaskell.com/blog/2017/6/12/taking-a-close-look-at-lenses)
 - [game example - program imperatively](http://www.haskellforall.com/2013/05/program-imperatively-using-haskell.html)
 
