@@ -39,11 +39,14 @@
 
 ## Monads
 - free
+        - http://www.parsonsmatt.org/2017/09/22/what_does_free_buy_us.html
 	- [What makes the free monad free?](https://blog.functorial.com/posts/2012-07-22-What-Makes-The-Free-Monad-Free.html)
 	- http://eed3si9n.com/herding-cats/Free-monads.html
 	- [cheap interpreters](https://www.tweag.io/posts/2018-02-05-free-monads.html)
 	- https://medium.com/@olxc/free-monads-explained-pt-1-a5c45fbdac30
 	- [Considered Harmful](https://markkarpov.com/post/free-monad-considered-harmful.html)
+        - http://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html
+        - https://jtobin.io/tour-of-some-recursive-types
 
 - co
 	- https://blog.functorial.com/posts/2016-08-07-Comonads-As-Spaces.html
