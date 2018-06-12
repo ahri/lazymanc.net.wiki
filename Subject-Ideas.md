@@ -9,9 +9,24 @@
 	- Networking (client/server [WebSockets], p2p [WebRTC])
 
 ## Lenses
-- [lens over tea](https://artyom.me/lens-over-tea-1)
-- [close look blog](https://mmhaskell.com/blog/2017/6/12/taking-a-close-look-at-lenses)
 - [game example - program imperatively](http://www.haskellforall.com/2013/05/program-imperatively-using-haskell.html)
+- [close look blog](https://mmhaskell.com/blog/2017/6/12/taking-a-close-look-at-lenses)
+- [onboarding](https://medium.com/urbint-engineering/haskell-lens-operator-onboarding-a235481e8fac)
+- [lens over tea](https://artyom.me/lens-over-tea-1) - more in-depth
+
+## Parallelism
+- Haskell wiki overviews for [Parallel](https://wiki.haskell.org/Parallel) and [Parallelism](https://wiki.haskell.org/Parallelism) provide a good starting point
+- *Data Parallelism*
+  - [Data Parallel Haskell](https://wiki.haskell.org/GHC/Data_Parallel_Haskell)
+  - 5-part [array programming series](https://www.tweag.io/posts/2017-11-16-repa.html) (using Repa) - see links at top for all posts 
+  - Array processing: [Massiv](https://github.com/lehins/massiv), vs. older [Repa](https://hackage.haskell.org/package/repa)
+- *Hands-on parallelism*
+  - [Intro](http://www.usrsb.in/laziness-and-parallelism.html) to `parallel` library
+  - [STM](http://book.realworldhaskell.org/read/software-transactional-memory.html)
+  - [Video on parallel programming in Haskell](https://www.youtube.com/watch?v=lC5UWG5N8oY)
+  - [OpenCL](https://lancelet.github.io/posts/2017-12-26-opencl-helloworld.html)
+  - [Haxl](https://github.com/facebook/Haxl)
+  - [Funflow](https://github.com/tweag/funflow)
 
 ## Recursion schemes
 - [blog intro series](http://blog.sumtypeofway.com/an-introduction-to-recursion-schemes/)
@@ -61,7 +76,5 @@
 - lots of overlap with monads & applicatives
 - [arrow extension](https://ocharles.org.uk/blog/guest-posts/2014-12-21-arrows.html)
 - [Understanding](https://en.wikibooks.org/wiki/Haskell/Understanding_arrows) looks thorough & has diagrams
-
-## The record problem
 
 ## Papers
