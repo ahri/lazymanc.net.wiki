@@ -8,44 +8,6 @@
 	- AI
 	- Networking (client/server [WebSockets], p2p [WebRTC])
 
-## Lenses
-- [game example - program imperatively](http://www.haskellforall.com/2013/05/program-imperatively-using-haskell.html)
-- [close look blog](https://mmhaskell.com/blog/2017/6/12/taking-a-close-look-at-lenses)
-- [onboarding](https://medium.com/urbint-engineering/haskell-lens-operator-onboarding-a235481e8fac)
-- [lens over tea](https://artyom.me/lens-over-tea-1) - more in-depth
-
-## Parallelism
-- Haskell wiki overviews for [Parallel](https://wiki.haskell.org/Parallel) and [Parallelism](https://wiki.haskell.org/Parallelism) provide a good starting point
-- *Data Parallelism*
-  - [Data Parallel Haskell](https://wiki.haskell.org/GHC/Data_Parallel_Haskell)
-  - 5-part [array programming series](https://www.tweag.io/posts/2017-11-16-repa.html) (using Repa) - see links at top for all posts 
-  - Array processing: [Massiv](https://github.com/lehins/massiv), vs. older [Repa](https://hackage.haskell.org/package/repa)
-- *Hands-on parallelism*
-  - [Intro](http://www.usrsb.in/laziness-and-parallelism.html) to `parallel` library
-  - [STM](http://book.realworldhaskell.org/read/software-transactional-memory.html)
-  - [Video on parallel programming in Haskell](https://www.youtube.com/watch?v=lC5UWG5N8oY)
-  - [OpenCL](https://lancelet.github.io/posts/2017-12-26-opencl-helloworld.html)
-  - [Haxl](https://github.com/facebook/Haxl)
-  - [Funflow](https://github.com/tweag/funflow)
-
-## Recursion schemes
-- [blog intro series](http://blog.sumtypeofway.com/an-introduction-to-recursion-schemes/)
-
-## FRP
-- [reflex with brick](http://hexagoxel.de/postsforpublish/posts/2017-10-30-brick-plus-reflex.html) to avoid ghcjs
-
-## Pipes/Streaming
-- [discussion](https://www.reddit.com/r/haskell/comments/5x2g0r/streaming_package_vs_pipes_conduit_question_on/)
-
-## Tagless final style
-- http://okmij.org/ftp/tagless-final/
-
-## Monoids
-- http://eed3si9n.com/herding-cats/Free-monoids.html
-- [Looong detailed post](https://bartoszmilewski.com/2017/02/09/monoids-on-steroids/)
-- [Free Monoidal Functors](https://bartoszmilewski.com/2018/02/17/free-monoidal-functors/)
-- [Beautiful Aggregations](http://tech.frontrowed.com/2017/09/22/aggregations/)
-
 ## Functors
 - [co, contra & pro](http://hao.codes/functors.html)
 - [profunctors](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-week/profunctors)
@@ -70,6 +32,43 @@
 
 - [free & cofree](http://dlaing.org/cofun/posts/free_and_cofree.html) - Free for DSLs, cofree for interpreters
 
+## Parallelism
+- Haskell wiki overviews for [Parallel](https://wiki.haskell.org/Parallel) and [Parallelism](https://wiki.haskell.org/Parallelism) provide a good starting point
+- *Data Parallelism*
+  - [Data Parallel Haskell](https://wiki.haskell.org/GHC/Data_Parallel_Haskell)
+  - 5-part [array programming series](https://www.tweag.io/posts/2017-11-16-repa.html) (using Repa) - see links at top for all posts 
+  - Array processing: [Massiv](https://github.com/lehins/massiv), vs. older [Repa](https://hackage.haskell.org/package/repa)
+- *Hands-on parallelism*
+  - [Intro](http://www.usrsb.in/laziness-and-parallelism.html) to `parallel` library
+  - [STM](http://book.realworldhaskell.org/read/software-transactional-memory.html)
+  - [Video on parallel programming in Haskell](https://www.youtube.com/watch?v=lC5UWG5N8oY)
+  - [OpenCL](https://lancelet.github.io/posts/2017-12-26-opencl-helloworld.html)
+  - [Haxl](https://github.com/facebook/Haxl)
+  - [Funflow](https://github.com/tweag/funflow)
+
+## Lenses
+- [game example - program imperatively](http://www.haskellforall.com/2013/05/program-imperatively-using-haskell.html)
+- [close look blog](https://mmhaskell.com/blog/2017/6/12/taking-a-close-look-at-lenses)
+- [onboarding](https://medium.com/urbint-engineering/haskell-lens-operator-onboarding-a235481e8fac)
+- [lens over tea](https://artyom.me/lens-over-tea-1) - more in-depth
+
+## Recursion schemes
+- [blog intro series](http://blog.sumtypeofway.com/an-introduction-to-recursion-schemes/)
+
+## FRP
+- [reflex with brick](http://hexagoxel.de/postsforpublish/posts/2017-10-30-brick-plus-reflex.html) to avoid ghcjs
+
+## Pipes/Streaming
+- [discussion](https://www.reddit.com/r/haskell/comments/5x2g0r/streaming_package_vs_pipes_conduit_question_on/)
+
+## Tagless final style
+- http://okmij.org/ftp/tagless-final/
+
+## Monoids
+- http://eed3si9n.com/herding-cats/Free-monoids.html
+- [Looong detailed post](https://bartoszmilewski.com/2017/02/09/monoids-on-steroids/)
+- [Free Monoidal Functors](https://bartoszmilewski.com/2018/02/17/free-monoidal-functors/)
+- [Beautiful Aggregations](http://tech.frontrowed.com/2017/09/22/aggregations/)
 
 ## Arrows
 - some scepticism about their use
