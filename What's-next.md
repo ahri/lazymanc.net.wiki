@@ -33,6 +33,7 @@
   - [STM](http://book.realworldhaskell.org/read/software-transactional-memory.html)
   - [Video on parallel programming in Haskell](https://www.youtube.com/watch?v=lC5UWG5N8oY)
   - [OpenCL](https://lancelet.github.io/posts/2017-12-26-opencl-helloworld.html)
+  - [Cloud Haskell](https://www.stackbuilders.com/tutorials/haskell/cloud-haskell/)
   - [Haxl](https://github.com/facebook/Haxl)
   - [Funflow](https://github.com/tweag/funflow)
 
