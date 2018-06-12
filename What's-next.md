@@ -62,10 +62,15 @@
 - [Beautiful Aggregations](http://tech.frontrowed.com/2017/09/22/aggregations/)
 
 ## Arrows
-- some scepticism about their use
+- some skepticism about their use
 - lots of overlap with monads & applicatives
 - [arrow extension](https://ocharles.org.uk/blog/guest-posts/2014-12-21-arrows.html)
 - [Understanding](https://en.wikibooks.org/wiki/Haskell/Understanding_arrows) looks thorough & has diagrams
+
+## Linear types
+- [Motivation](https://m0ar.github.io/safe-streaming/2017/06/19/linear-types-101.html)
+- [Detail](https://www.tweag.io/posts/2017-03-13-linear-types.html)
+- Further reading: https://arxiv.org/pdf/1710.09756.pdf, https://www.microsoft.com/en-us/research/wp-content/uploads/2017/03/haskell-linear-submitted.pdf
 
 ## Group project
 - [bombastic-hs](http://github.com/ahri/bombastic-hs) only has basic logic, plenty of work to do
