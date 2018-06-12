@@ -1,13 +1,3 @@
-
-## Group project
-- [bombastic-hs](http://github.com/ahri/bombastic-hs) only has basic logic, plenty of work to do
-	- refactoring since I wrote it before I knew any typeclasses
-	- UI
-		- CLI
-		- Web
-	- AI
-	- Networking (client/server [WebSockets], p2p [WebRTC])
-
 ## Functors
 - [co, contra & pro](http://hao.codes/functors.html)
 - [profunctors](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-week/profunctors)
@@ -76,4 +66,13 @@
 - [arrow extension](https://ocharles.org.uk/blog/guest-posts/2014-12-21-arrows.html)
 - [Understanding](https://en.wikibooks.org/wiki/Haskell/Understanding_arrows) looks thorough & has diagrams
 
-## Papers
+## Group project
+- [bombastic-hs](http://github.com/ahri/bombastic-hs) only has basic logic, plenty of work to do
+  - refactoring
+    - typeclass application
+    - DSL with StateT
+  - UI
+    - CLI
+    - Web
+  - AI
+  - Networking (client/server [WebSockets], p2p [WebRTC])
