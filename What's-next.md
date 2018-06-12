@@ -40,6 +40,7 @@
 - [game example - program imperatively](http://www.haskellforall.com/2013/05/program-imperatively-using-haskell.html)
 - [close look blog](https://mmhaskell.com/blog/2017/6/12/taking-a-close-look-at-lenses)
 - [onboarding](https://medium.com/urbint-engineering/haskell-lens-operator-onboarding-a235481e8fac)
+- [more theory](https://blog.jle.im/entry/lenses-products-prisms-sums.html)
 - [lens over tea](https://artyom.me/lens-over-tea-1) - more in-depth
 
 ## Recursion schemes
