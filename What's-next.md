@@ -37,11 +37,13 @@
   - [Funflow](https://github.com/tweag/funflow)
 
 ## Lenses
-- [game example - program imperatively](http://www.haskellforall.com/2013/05/program-imperatively-using-haskell.html)
-- [close look blog](https://mmhaskell.com/blog/2017/6/12/taking-a-close-look-at-lenses)
-- [onboarding](https://medium.com/urbint-engineering/haskell-lens-operator-onboarding-a235481e8fac)
-- [more theory](https://blog.jle.im/entry/lenses-products-prisms-sums.html)
-- [lens over tea](https://artyom.me/lens-over-tea-1) - more in-depth
+- [Motivation](http://www.haskellforall.com/2013/05/program-imperatively-using-haskell.html)
+- Detail
+  - [close look blog](https://mmhaskell.com/blog/2017/6/12/taking-a-close-look-at-lenses)
+  - [onboarding](https://medium.com/urbint-engineering/haskell-lens-operator-onboarding-a235481e8fac)
+- Further reading
+  - [more theory](https://blog.jle.im/entry/lenses-products-prisms-sums.html)
+  - [lens over tea](https://artyom.me/lens-over-tea-1) - more in-depth
 
 ## Recursion schemes
 - [blog intro series](http://blog.sumtypeofway.com/an-introduction-to-recursion-schemes/)
@@ -70,7 +72,9 @@
 ## Linear types
 - [Motivation](https://m0ar.github.io/safe-streaming/2017/06/19/linear-types-101.html)
 - [Detail](https://www.tweag.io/posts/2017-03-13-linear-types.html)
-- Further reading: https://arxiv.org/pdf/1710.09756.pdf, https://www.microsoft.com/en-us/research/wp-content/uploads/2017/03/haskell-linear-submitted.pdf
+- Further reading
+  - https://arxiv.org/pdf/1710.09756.pdf
+  - https://www.microsoft.com/en-us/research/wp-content/uploads/2017/03/haskell-linear-submitted.pdf
 
 ## Group project
 - [bombastic-hs](http://github.com/ahri/bombastic-hs) only has basic logic, plenty of work to do
