@@ -1,9 +1,3 @@
-## Functors
-- [co, contra & pro](http://hao.codes/functors.html)
-- [profunctors](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-week/profunctors)
-- [24 days contravariant](https://ocharles.org.uk/blog/guest-posts/2013-12-21-24-days-of-hackage-contravariant.html)
-- [24 days profunctor](https://ocharles.org.uk/blog/guest-posts/2013-12-22-24-days-of-hackage-profunctors.html)
-
 ## Monads
 ### Free Monads
 - [Motivation](https://www.tweag.io/posts/2018-02-05-free-monads.html)
@@ -16,13 +10,18 @@
 - Further reading
   - https://jtobin.io/tour-of-some-recursive-types
 
-
 ### Co-Monads
 - https://blog.functorial.com/posts/2016-08-07-Comonads-As-Spaces.html
 - [Declarative UIs](https://functorial.com/the-future-is-comonadic/main.pdf) (very short paper)
 - cofree
 
 - [free & cofree](http://dlaing.org/cofun/posts/free_and_cofree.html) - Free for DSLs, cofree for interpreters
+
+## Functors
+- [co, contra & pro](http://hao.codes/functors.html)
+- [profunctors](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-week/profunctors)
+- [24 days contravariant](https://ocharles.org.uk/blog/guest-posts/2013-12-21-24-days-of-hackage-contravariant.html)
+- [24 days profunctor](https://ocharles.org.uk/blog/guest-posts/2013-12-22-24-days-of-hackage-profunctors.html)
 
 ## Parallelism
 - Haskell wiki overviews for [Parallel](https://wiki.haskell.org/Parallel) and [Parallelism](https://wiki.haskell.org/Parallelism) provide a good starting point
