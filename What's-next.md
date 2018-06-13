@@ -5,37 +5,37 @@
 - [24 days profunctor](https://ocharles.org.uk/blog/guest-posts/2013-12-22-24-days-of-hackage-profunctors.html)
 
 ## Monads
-- free
-        - http://www.parsonsmatt.org/2017/09/22/what_does_free_buy_us.html
-	- [What makes the free monad free?](https://blog.functorial.com/posts/2012-07-22-What-Makes-The-Free-Monad-Free.html)
-	- http://eed3si9n.com/herding-cats/Free-monads.html
-	- [cheap interpreters](https://www.tweag.io/posts/2018-02-05-free-monads.html)
-	- https://medium.com/@olxc/free-monads-explained-pt-1-a5c45fbdac30
-	- [Considered Harmful](https://markkarpov.com/post/free-monad-considered-harmful.html)
-	- http://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html
-	- https://jtobin.io/tour-of-some-recursive-types
+### Free Monads
+- http://www.parsonsmatt.org/2017/09/22/what_does_free_buy_us.html
+- [What makes the free monad free?](https://blog.functorial.com/posts/2012-07-22-What-Makes-The-Free-Monad-Free.html)
+- http://eed3si9n.com/herding-cats/Free-monads.html
+- [cheap interpreters](https://www.tweag.io/posts/2018-02-05-free-monads.html)
+- https://medium.com/@olxc/free-monads-explained-pt-1-a5c45fbdac30
+- [Considered Harmful](https://markkarpov.com/post/free-monad-considered-harmful.html)
+- http://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html
+- https://jtobin.io/tour-of-some-recursive-types
 
-- co
-	- https://blog.functorial.com/posts/2016-08-07-Comonads-As-Spaces.html
-	- [Declarative UIs](https://functorial.com/the-future-is-comonadic/main.pdf) (very short paper)
-	- cofree
+### Co-Monads
+- https://blog.functorial.com/posts/2016-08-07-Comonads-As-Spaces.html
+- [Declarative UIs](https://functorial.com/the-future-is-comonadic/main.pdf) (very short paper)
+- cofree
 
 - [free & cofree](http://dlaing.org/cofun/posts/free_and_cofree.html) - Free for DSLs, cofree for interpreters
 
 ## Parallelism
 - Haskell wiki overviews for [Parallel](https://wiki.haskell.org/Parallel) and [Parallelism](https://wiki.haskell.org/Parallelism) provide a good starting point
-- *Data Parallelism*
-  - [Data Parallel Haskell](https://wiki.haskell.org/GHC/Data_Parallel_Haskell)
-  - 5-part [array programming series](https://www.tweag.io/posts/2017-11-16-repa.html) (using Repa) - see links at top for all posts 
-  - Array processing: [Massiv](https://github.com/lehins/massiv), vs. older [Repa](https://hackage.haskell.org/package/repa)
-- *Hands-on parallelism*
-  - [Intro](http://www.usrsb.in/laziness-and-parallelism.html) to `parallel` library
-  - [STM](http://book.realworldhaskell.org/read/software-transactional-memory.html)
-  - [Video on parallel programming in Haskell](https://www.youtube.com/watch?v=lC5UWG5N8oY)
-  - [OpenCL](https://lancelet.github.io/posts/2017-12-26-opencl-helloworld.html)
-  - [Cloud Haskell](https://www.stackbuilders.com/tutorials/haskell/cloud-haskell/)
-  - [Haxl](https://github.com/facebook/Haxl)
-  - [Funflow](https://github.com/tweag/funflow)
+### Data Parallelism
+- [Data Parallel Haskell](https://wiki.haskell.org/GHC/Data_Parallel_Haskell)
+- 5-part [array programming series](https://www.tweag.io/posts/2017-11-16-repa.html) (using Repa) - see links at top for all posts 
+- Array processing: [Massiv](https://github.com/lehins/massiv), vs. older [Repa](https://hackage.haskell.org/package/repa)
+### Hands-on parallelism
+- [Intro](http://www.usrsb.in/laziness-and-parallelism.html) to `parallel` library
+- [STM](http://book.realworldhaskell.org/read/software-transactional-memory.html)
+- [Video on parallel programming in Haskell](https://www.youtube.com/watch?v=lC5UWG5N8oY)
+- [OpenCL](https://lancelet.github.io/posts/2017-12-26-opencl-helloworld.html)
+- [Cloud Haskell](https://www.stackbuilders.com/tutorials/haskell/cloud-haskell/)
+- [Haxl](https://github.com/facebook/Haxl)
+- [Funflow](https://github.com/tweag/funflow)
 
 ## Lenses
 - [Motivation](http://www.haskellforall.com/2013/05/program-imperatively-using-haskell.html)
