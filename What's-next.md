@@ -9,6 +9,7 @@
   - [Considered Harmful](https://markkarpov.com/post/free-monad-considered-harmful.html)
 - Further reading
   - [A Tour of Some Useful Recursive Types](https://jtobin.io/tour-of-some-recursive-types)
+  - [Data types à la carte](http://www.cs.ru.nl/~W.Swierstra/Publications/DataTypesALaCarte.pdf)
 
 ### Co-Monads
 - https://blog.functorial.com/posts/2016-08-07-Comonads-As-Spaces.html
