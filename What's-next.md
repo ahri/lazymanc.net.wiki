@@ -50,6 +50,7 @@
 
 ## Recursion schemes
 - [blog intro series](http://blog.sumtypeofway.com/an-introduction-to-recursion-schemes/)
+- [The Expression Problem](https://eli.thegreenplace.net/2016/the-expression-problem-and-its-solutions/)
 
 ## FRP
 - [reflex with brick](http://hexagoxel.de/postsforpublish/posts/2017-10-30-brick-plus-reflex.html) to avoid ghcjs
