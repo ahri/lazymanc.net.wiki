@@ -8,7 +8,7 @@
   - [A more CT view on it](https://blog.functorial.com/posts/2012-07-22-What-Makes-The-Free-Monad-Free.html)
   - [Considered Harmful](https://markkarpov.com/post/free-monad-considered-harmful.html)
 - Further reading
-  - https://jtobin.io/tour-of-some-recursive-types
+  - [A Tour of Some Useful Recursive Types](https://jtobin.io/tour-of-some-recursive-types)
 
 ### Co-Monads
 - https://blog.functorial.com/posts/2016-08-07-Comonads-As-Spaces.html
