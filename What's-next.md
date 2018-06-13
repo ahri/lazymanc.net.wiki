@@ -12,8 +12,8 @@
 	- [cheap interpreters](https://www.tweag.io/posts/2018-02-05-free-monads.html)
 	- https://medium.com/@olxc/free-monads-explained-pt-1-a5c45fbdac30
 	- [Considered Harmful](https://markkarpov.com/post/free-monad-considered-harmful.html)
-        - http://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html
-        - https://jtobin.io/tour-of-some-recursive-types
+	- http://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html
+	- https://jtobin.io/tour-of-some-recursive-types
 
 - co
 	- https://blog.functorial.com/posts/2016-08-07-Comonads-As-Spaces.html
