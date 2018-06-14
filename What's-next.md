@@ -82,6 +82,10 @@
   - https://arxiv.org/pdf/1710.09756.pdf
   - https://www.microsoft.com/en-us/research/wp-content/uploads/2017/03/haskell-linear-submitted.pdf
 
+## Denotational semantics
+
+- [Follow the denotation](http://reasonablypolymorphic.com/blog/follow-the-denotation/)
+
 ## Group project
 - [bombastic-hs](http://github.com/ahri/bombastic-hs) only has basic logic, plenty of work to do
   - refactoring
