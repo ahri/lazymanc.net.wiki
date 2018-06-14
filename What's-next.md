@@ -59,6 +59,9 @@
 ## Pipes/Streaming
 - [discussion](https://www.reddit.com/r/haskell/comments/5x2g0r/streaming_package_vs_pipes_conduit_question_on/)
 - https://hackage.haskell.org/package/foldl-1.2.3/docs/Control-Foldl.html
+- https://hackage.haskell.org/package/streamly
+- https://www.reddit.com/r/haskell/comments/85jgm5/say_hello_to_haskell_streaming_performance/
+- https://hackage.haskell.org/package/streamly-0.1.1/docs/Streamly-Tutorial.html
 
 ## Tagless final style
 - http://okmij.org/ftp/tagless-final/
