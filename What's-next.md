@@ -1,6 +1,7 @@
 ## Monads
 ### Free Monads
 - [Motivation](https://www.tweag.io/posts/2018-02-05-free-monads.html)
+- Prerequisite: [MonadFix](https://elvishjerricco.github.io/2017/08/22/monadfix-is-time-travel.html)
 - Detail
   - [Why Free Monads Matter](http://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html)
   - [What does Free buy us?](http://www.parsonsmatt.org/2017/09/22/what_does_free_buy_us.html)
