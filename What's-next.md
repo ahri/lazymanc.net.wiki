@@ -51,6 +51,7 @@
 
 ## Recursion schemes
 - [blog intro series](http://blog.sumtypeofway.com/an-introduction-to-recursion-schemes/)
+- [Programming with bananas and barbed wire. (Part 1 - not sure if there was a part 2)](https://monad.cat/posts/2016-05-10-barbed-wire.html)
 - [The Expression Problem](https://eli.thegreenplace.net/2016/the-expression-problem-and-its-solutions/)
 - [Bunch of links](https://github.com/passy/awesome-recursion-schemes)
 
