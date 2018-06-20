@@ -1,6 +1,6 @@
 ## Recursion schemes
-- [Recursion Schemes blog series (5 Parts)](http://blog.sumtypeofway.com/an-introduction-to-recursion-schemes/)
-- [Programming with bananas and barbed wire. (Part 1 - not sure if there was a part 2)](https://monad.cat/posts/2016-05-10-barbed-wire.html)
+- [Recursion Schemes blog series (5 parts)](http://blog.sumtypeofway.com/an-introduction-to-recursion-schemes/)
+- [Programming with bananas and barbed wire (part 1 - not sure if there was a part 2)](https://monad.cat/posts/2016-05-10-barbed-wire.html)
 - Further reading
   - [The Expression Problem](https://eli.thegreenplace.net/2016/the-expression-problem-and-its-solutions/)
   - [Data vs. Codata](https://www.tac-tics.net/blog/data-vs-codata)
