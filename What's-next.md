@@ -1,7 +1,14 @@
+## Recursion schemes
+- [Recursion Schemes blog series (5 Parts)](http://blog.sumtypeofway.com/an-introduction-to-recursion-schemes/)
+- [Programming with bananas and barbed wire. (Part 1 - not sure if there was a part 2)](https://monad.cat/posts/2016-05-10-barbed-wire.html)
+- Further reading
+  - [The Expression Problem](https://eli.thegreenplace.net/2016/the-expression-problem-and-its-solutions/)
+  - [Data vs. Codata](https://www.tac-tics.net/blog/data-vs-codata)
+  - [Bunch of links](https://github.com/passy/awesome-recursion-schemes)
+
 ## Monads
 ### Free Monads
 - [Motivation](https://www.tweag.io/posts/2018-02-05-free-monads.html)
-- Prerequisite: [MonadFix](https://elvishjerricco.github.io/2017/08/22/monadfix-is-time-travel.html)
 - Detail
   - [Why Free Monads Matter](http://www.haskellforall.com/2012/06/you-could-have-invented-free-monads.html)
   - [What does Free buy us?](http://www.parsonsmatt.org/2017/09/22/what_does_free_buy_us.html)
@@ -24,6 +31,9 @@
 - [profunctors](https://www.schoolofhaskell.com/school/to-infinity-and-beyond/pick-of-the-week/profunctors)
 - [24 days contravariant](https://ocharles.org.uk/blog/guest-posts/2013-12-21-24-days-of-hackage-contravariant.html)
 - [24 days profunctor](https://ocharles.org.uk/blog/guest-posts/2013-12-22-24-days-of-hackage-profunctors.html)
+
+Fix & MonadFix
+- [MonadFix is Time Travel (covers Fix, too)](https://elvishjerricco.github.io/2017/08/22/monadfix-is-time-travel.html)
 
 ## Parallelism
 - Haskell wiki overviews for [Parallel](https://wiki.haskell.org/Parallel) and [Parallelism](https://wiki.haskell.org/Parallelism) provide a good starting point
@@ -48,12 +58,6 @@
 - Further reading
   - [more theory](https://blog.jle.im/entry/lenses-products-prisms-sums.html)
   - [lens over tea](https://artyom.me/lens-over-tea-1) - more in-depth
-
-## Recursion schemes
-- [blog intro series](http://blog.sumtypeofway.com/an-introduction-to-recursion-schemes/)
-- [Programming with bananas and barbed wire. (Part 1 - not sure if there was a part 2)](https://monad.cat/posts/2016-05-10-barbed-wire.html)
-- [The Expression Problem](https://eli.thegreenplace.net/2016/the-expression-problem-and-its-solutions/)
-- [Bunch of links](https://github.com/passy/awesome-recursion-schemes)
 
 ## FRP
 - [reflex with brick](http://hexagoxel.de/postsforpublish/posts/2017-10-30-brick-plus-reflex.html) to avoid ghcjs
