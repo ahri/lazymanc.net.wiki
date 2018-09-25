@@ -27,7 +27,7 @@ add_one(2); // result: 3
 
 Ok, maybe "nifty" is over-egging it. Think of it like the Factory pattern - in OO languages we make special abstractions to add bits of data when convenient, producing "factories" that can later be executed to produce the object we really want. This basic idea is common to the Builder concept, too.
 
-Let's consider that we want to allow a user to specify how wide the columns on their spreadsheet are, and pretend we're outputting that spreadsheet into a fixed-width ascii field.
+Let's consider that we want to allow a user to specify how wide the columns on their spreadsheet are, and pretend we're outputting that spreadsheet into a fixed-width ascii field so we have to make sure that short strings get padded out.
 
 ```javascript
 const leftpad = (width, str) => str.padStart(width);
