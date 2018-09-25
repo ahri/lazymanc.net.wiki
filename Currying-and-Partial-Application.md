@@ -16,7 +16,7 @@ const add_c = x => y => x + y;
 add_c(1)(2); // result: 3
 ```
 
-The definition is almost the same, but we added another fat arrow - looks weird eh? And now calling it looks weird too, because we can only pass in one argument per function. But we get the right result so at least nothing is broken!
+The definition is almost the same, but we added another arrow - looks weird eh? And now calling it looks weird too, because we can only pass in one argument per function. But we get the right result so at least nothing is broken!
 
 So what's the point? Well, it allows you do nifty things like this:
 
@@ -41,7 +41,7 @@ const user_config = 5;
 leftpad(user_config, "foo"); // result: "  foo"
 ```
 
-an alternative might be to use this currying technique:
+an alternative might be to use this currying technique - note that we have two arrows in our definition this time:
 
 ```javascript
 const leftpad = width => str => str.padStart(width);
