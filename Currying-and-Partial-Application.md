@@ -27,27 +27,38 @@ add_one(2); // result: 3
 
 Ok, maybe "nifty" is over-egging it. Think of it like the Factory pattern - in OO languages we make special abstractions to add bits of data when convenient, producing "factories" that can later be executed to produce the object we really want. This basic idea is common to the Builder concept, too.
 
-```javascript
-const has_letter_a = new RegExp("a"); // can be written differently
-has_letter_a.exec("foo"); // result: null
-has_letter_a.exec("bar"); // result: ["a", index: 1, input: "bar", groups: undefined]
-```
-
-Here we stored up a bit of data (a regular expression matching the letter 'a') and used it later on (when we called `.exec()`), so we could tweak that:
+Let's consider that we want to allow a user to specify how wide the columns on their spreadsheet are, and pretend we're outputting that spreadsheet into a fixed-width ascii field.
 
 ```javascript
-const regex_c = pattern => { const p = new RegExp(pattern); return s => p.exec(s); };
-regex_c("a")("foo"); // result: null
-regex_c("a")("bar"); // result: ["a", index: 1, input: "bar", groups: undefined]
-
-has_letter_a2 = regex_c("a");
-has_letter_a2("foo"); // result: null
-has_letter_a2("bar"); // result: ["a", index: 1, input: "bar", groups: undefined]
+const leftpad = (width, str) => str.padStart(width);
 ```
 
-Hopefully this illustrates both what Currying is, and also provides familiar points of reference for a JavaScript programmer.
+So we can remember this user configuration and use our `leftpad` function when we're outputting our spreadsheet:
 
-Let's compare Haskell, where functions are automatically curried for us, to JS we manually curried our `add_c` function:
+```javascript
+const user_config = 5;
+// ... many lines of code later ...
+leftpad(user_config, "foo"); // result: "  foo"
+```
+
+an alternative might be to use this currying technique:
+
+```javascript
+const leftpad = width => str => str.padStart(width);
+```
+
+which we can then preload with this user configuration:
+
+```javascript
+const user_config = 5;
+const configured_padder = leftpad(user_config);
+// ... many lines of code later ...
+configured_padder("foo"); // result: "  foo"
+```
+
+Hopefully this illustrates both what Currying is, and also provides familiar points of reference for a JavaScript programmer. This technique can be used to substitute for constructor parameters, factories and builders.
+
+Ok, now let's compare Haskell vs. JS, where Haskell functions are automatically curried for us which is a bit neater than in JS where we manually curried our `add_c` function:
 
 ```haskell
 add :: Int -> Int -> Int -- given two ints, give me an int back
