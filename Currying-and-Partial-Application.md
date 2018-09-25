@@ -33,7 +33,7 @@ has_letter_a.exec("foo"); // result: null
 has_letter_a.exec("bar"); // result: ["a", index: 1, input: "bar", groups: undefined]
 ```
 
-Here we stored up a bit of data (a regular expression matching the letter 'a') and used it later on (when we called `.exec()`, so we could tweak that:
+Here we stored up a bit of data (a regular expression matching the letter 'a') and used it later on (when we called `.exec()`), so we could tweak that:
 
 ```javascript
 const regex_c = pattern => { const p = new RegExp(pattern); return s => p.exec(s); };
@@ -47,28 +47,29 @@ has_letter_a2("bar"); // result: ["a", index: 1, input: "bar", groups: undefined
 
 Hopefully this illustrates both what Currying is, and also provides familiar points of reference for a JavaScript programmer.
 
-Just to compare, Haskell functions are always curried:
+Let's compare Haskell, where functions are automatically curried for us, to JS we manually curried our `add_c` function:
 
 ```haskell
 add :: Int -> Int -> Int -- given two ints, give me an int back
 add x y = x + y
 
+-- JS: add_c(1)(2); // result: 3
 add 1 2 -- result: 3
 
+-- JS: const add_one = add_c(1);
 add_one = add 1
+
+-- JS: add_one(2); // result: 3
 add_one 2 -- result: 3
 ```
 
-And whilst the Haskell type notation probably looks a bit weird right now, it has the interesting effect that you can put parentheses around the types to illustrate what the type might look like in another (typed) language, note that these parentheses are valid syntax but are not required:
+And whilst the Haskell type notation probably looks a bit weird right now, it has the interesting effect that you can put parentheses around the types to illustrate what the type might look like in another language, note that these parentheses are valid syntax but are not required:
 
 ```haskell
 add :: (Int -> Int) -> Int -- given two ints, give me an int back
 add x y = x + y
 
 add 1 2 -- result: 3
-
-add_one = add 1
-add_one 2 -- result: 3
 ```
 
 # Partial Application
@@ -80,9 +81,6 @@ add :: Int -> (Int -> Int) -- given an int, return a function
 add x y = x + y
 
 add 1 2 -- result: 3
-
-add_one = add 1
-add_one 2 -- result: 3
 ```
 
 Think back to the first and second examples:
