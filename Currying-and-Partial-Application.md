@@ -54,24 +54,42 @@ add :: Int -> Int -> Int -- given two ints, give me an int back
 add x y = x + y
 
 add 1 2 -- result: 3
+
+add_one = add 1
+add_one 2 -- result: 3
 ```
 
-And whilst the Haskell type notation probably looks a bit weird right now, it has the interesting effect that you can put brackets around the types to illustrate what the type might look like in another (typed) language:
+And whilst the Haskell type notation probably looks a bit weird right now, it has the interesting effect that you can put parentheses around the types to illustrate what the type might look like in another (typed) language, note that these parentheses are valid syntax but are not required:
 
 ```haskell
 add :: (Int -> Int) -> Int -- given two ints, give me an int back
 add x y = x + y
 
 add 1 2 -- result: 3
+
+add_one = add 1
+add_one 2 -- result: 3
 ```
 
 # Partial Application
 
-You've probably figured this out already, but this term means that a function has received some, but not all of its arguments, so it's effectively a Factory (or a Builder, if it's waiting for a few more arguments!) until it's been fully applied and can return its result. The bracketing technique can be used to illustrate this:
+You've probably figured this out already, but this term means that a function has received some, but not all of its arguments, so it's effectively a Factory (or a Builder, if it's waiting for a few more arguments!) until it's been fully applied and can return its result. The parenthesizing technique can be used to illustrate this:
 
 ```haskell
-add :: Int -> (Int -> Int) -- given an int, return a function awaiting an int that will result in an int
+add :: Int -> (Int -> Int) -- given an int, return a function
 add x y = x + y
 
 add 1 2 -- result: 3
+
+add_one = add 1
+add_one 2 -- result: 3
 ```
+
+Think back to the first and second examples:
+
+```javascript
+const add = (x, y) => x + y;
+const add_c = x => y => x + y;
+```
+
+In JavaScript we manually curried the `add` function, but in Haskell all functions are curried automatically so there's no need to differentiate between them, and because this is built into the language, application of the functions is the same whether they are accepting one or more parameters.
