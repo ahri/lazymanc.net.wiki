@@ -1,0 +1,77 @@
+# Currying
+
+Currying is the process of taking a multi-parameter function and turning it into a single-parameter function.
+
+Let's take an example using JavaScript so you can follow along in your browser (hit F12, click "Console"):
+
+```javascript
+const add = (x, y) => x + y;
+add(1, 2); // result: 3
+```
+
+To curry this function, all we need to do is add one more step to the definition, so instead of returning the result straight away, we instead take the first argument and squirrel it away for later use, giving back a new function. Let's have a look:
+
+```javascript
+const add_c = x => y => x + y;
+add_c(1)(2); // result: 3
+```
+
+The definition is almost the same, but we added another fat arrow - looks weird eh? And now calling it looks weird too, because we can only pass in one argument per function. But we get the right result so at least nothing is broken!
+
+So what's the point? Well, it allows you do nifty things like this:
+
+```javascript
+const add_one = add_c(1);
+add_one(2); // result: 3
+```
+
+Ok, maybe "nifty" is over-egging it. Think of it like the Factory pattern - in OO languages we make special abstractions to add bits of data when convenient, producing "factories" that can later be executed to produce the object we really want. This basic idea is common to the Builder concept, too.
+
+```javascript
+const has_letter_a = new RegExp("a"); // can be written differently
+has_letter_a.exec("foo"); // result: null
+has_letter_a.exec("bar"); // result: ["a", index: 1, input: "bar", groups: undefined]
+```
+
+Here we stored up a bit of data (a regular expression matching the letter 'a') and used it later on (when we called `.exec()`, so we could tweak that:
+
+```javascript
+const regex_c = pattern => { const p = new RegExp(pattern); return s => p.exec(s); };
+regex_c("a")("foo"); // result: null
+regex_c("a")("bar"); // result: ["a", index: 1, input: "bar", groups: undefined]
+
+has_letter_a2 = regex_c("a");
+has_letter_a2("foo"); // result: null
+has_letter_a2("bar"); // result: ["a", index: 1, input: "bar", groups: undefined]
+```
+
+Hopefully this illustrates both what Currying is, and also provides familiar points of reference for a JavaScript programmer.
+
+Just to compare, Haskell functions are always curried:
+
+```haskell
+add :: Int -> Int -> Int -- given two ints, give me an int back
+add x y = x + y
+
+add 1 2 -- result: 3
+```
+
+And whilst the Haskell type notation probably looks a bit weird right now, it has the interesting effect that you can put brackets around the types to illustrate what the type might look like in another (typed) language:
+
+```haskell
+add :: (Int -> Int) -> Int -- given two ints, give me an int back
+add x y = x + y
+
+add 1 2 -- result: 3
+```
+
+# Partial Application
+
+You've probably figured this out already, but this term means that a function has received some, but not all of its arguments, so it's effectively a Factory (or a Builder, if it's waiting for a few more arguments!) until it's been fully applied and can return its result. The bracketing technique can be used to illustrate this:
+
+```haskell
+add :: Int -> (Int -> Int) -- given an int, return a function awaiting an int that will result in an int
+add x y = x + y
+
+add 1 2 -- result: 3
+```
