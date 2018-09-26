@@ -14,7 +14,7 @@ Now we need to start using another word: "function" - it's used in a maths sense
 
 In the analogy I'm saying (in mathsy terms) that curry-the-food is a function of its ingredients, and that we can keep adding these ingredients as we have them available.
 
-In Haskell we'd capture the above in some notation:
+In Haskell we'd capture the above in some notation, you shouldn't expect to understand all the odd characters used but you can hopefully see the parallels between the paragraphs above and the code provided to capture it:
 
 ```haskell
 -- first we encode the recipe for curry:
@@ -30,8 +30,7 @@ curryMeal = step2 ghee     -- and again, we're dependent upon step2
 curryMealAllInOne = makeCurry onions potatoes cinnamon garlic cumin ghee
 ```
 
-You shouldn't expect to understand all the odd characters used, but you can hopefully see the parallels between the paragraphs above and the code provided to capture it.
-
+***
 
 # For programmers
 
