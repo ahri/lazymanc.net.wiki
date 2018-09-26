@@ -13,5 +13,6 @@ First, install Stack:
 
 Then, get set up:
 
-1. Setup Haskell: `stack setup` (this takes a while, so go and make some coffee!)
-2. Validate that GHCi works: `stack ghci`, then `:quit` to leave
+1. Make absolutely sure stack is up to date: `stack update`
+2. Setup Haskell: `stack setup` (this takes a while, so go and make some coffee!)
+3. Validate that GHCi works: `stack ghci`, then `:quit` to leave
