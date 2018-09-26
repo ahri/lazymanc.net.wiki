@@ -10,12 +10,14 @@ So on with the definitions:
 
 There are many ways in which this analogy breaks down, so you'll just have to suspend disbelief and go with it!
 
+Now we need to start using another word: "function" - it's used in a maths sense where we consider it a machine into which we put things and it produces something out of the other end, if the things we put in are called "inputs" and the thing we get out is called an "output" then we say: the output is a function of its inputs.
+
 In the analogy I'm saying (in mathsy terms) that curry-the-food is a function of its ingredients, and that we can keep adding these ingredients as we have them available.
 
 In Haskell we'd capture the above in some notation:
 
 ```haskell
--- first we define the abstract idea of making curry
+-- first we encode the recipe for curry:
 makeCurry :: Onions -> Potatoes -> Cinnamon -> Garlic -> Cumin -> Ghee -> Curry
 makeCurry = undefined -- sorry, this is not a cookery website, so I'm skipping making the actual curry!
 
