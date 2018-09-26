@@ -1,4 +1,4 @@
-These concepts are critical to understand in order to learn Haskell, and can be gleaned from the first chapter of the [Haskell Book](http://haskellbook.com/) which uses Lambda Calculus to explain them. My feeling is that this can scare people away, and that while I certainly advocate reading the chapter and doing the exercises (which are actually fun!) I want to provide explanations for both non-programmers and for programmers too - without any mathematical notation - hopefully engaging a wider audience, and sneaking the mathematics in.
+These concepts are critical to understand in order to learn Haskell, and can be gleaned from the first chapter of the [Haskell Book](http://haskellbook.com/) which uses Lambda Calculus to explain them. My feeling is that this can scare people away, and that while I certainly advocate reading the chapter and doing the exercises (which are actually fun!) I want to provide explanations for both non-programmers and for programmers too - without any mathematical notation - hopefully engaging a wider audience.
 
 # For non-programmers
 
