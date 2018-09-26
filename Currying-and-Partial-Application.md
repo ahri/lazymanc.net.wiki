@@ -1,4 +1,39 @@
-# Currying
+# For non-programmers
+
+"Currying" and "partial application" are just a couple of many terms that you'll need to get used to; it's best to face up to this now: computer science and maths hold many concepts that don't directly relate to the real world, so while we might be able to provide analogies using real world examples, the concepts themselves don't have a normal name we can easily use so we end up with new names - which makes more sense than re-using inappropriate names; that would get confusing. So brace yourself for that, write the weird names down, and write down what they mean to you - expecting to alter them as you go and realise that you may have been subtly wrong (I speak from experience!)
+
+So on with the definitions:
+
+Currying is a term that means being able to deal with inputs one at a time, in batches, or all at once - this probably seems natural to you if you're not a programmer, but in most programming languages it's all-or-nothing! If you want to make a curry you need to have all the ingredients read right now or you absolutely refuse to make it at all. Maybe this is why programmers get confused about the real world. _Actually the name is unrelated to curry-the-food and is actually named after [Curry](https://en.wikipedia.org/wiki/Haskell_Curry)-the-mathematician whose first name was Haskell :)_
+
+Partial application, then, is a term used to describe only having a few ingredients right now - you probably have (1) onions, potatoes, cinnamon and maybe some garlic, but aiming to complete the process some time; maybe after nipping to the shops to buy (2) cumin and ghee, realising that Tesco doesn't sell the latter, and hopping on a bus to your local south-Asian supermarket (3) to pick some up before getting home to do the actual cooking. At each numbered point you partially-applied ingredients.
+
+There are many ways in which this analogy breaks down, so you'll just have to suspend disbelief and go with it!
+
+In the analogy I'm saying (in mathsy terms) that curry-the-food is a function of its ingredients, and that we can keep adding these ingredients as we have them available.
+
+In Haskell we'd capture the above in some notation:
+
+```haskell
+-- first we define the abstract idea of making curry
+makeCurry :: Onions -> Potatoes -> Cinnamon -> Garlic -> Cumin -> Ghee -> Curry
+makeCurry = undefined -- sorry, this is not a cookery website, so I'm skipping making the actual curry!
+
+-- as described above, step-wise
+step1 = makeCurry onions potatoes cinnamon garlic
+step2 = step1 cumin        -- note that we're dependent upon step1
+curryMeal = step2 ghee     -- and again, we're dependent upon step2
+
+-- in the style required in most languages:
+curryMealAllInOne = makeCurry onions potatoes cinnamon garlic cumin ghee
+```
+
+You shouldn't expect to understand all the odd characters used, but you can hopefully see the parallels between the paragraphs above and the code provided to capture it.
+
+
+# For programmers
+
+## Currying
 
 Currying is the process of taking a multi-parameter function and turning it into a single-parameter function.
 
@@ -83,7 +118,7 @@ add x y = x + y
 add 1 2 -- result: 3
 ```
 
-# Partial Application
+## Partial Application
 
 You've probably figured this out already, but this term means that a function has received some, but not all of its arguments, so it's effectively a Factory (or a Builder, if it's waiting for a few more arguments!) until it's been fully applied and can return its result. The parenthesizing technique can be used to illustrate this:
 
