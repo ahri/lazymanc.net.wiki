@@ -1,8 +1,8 @@
-These concepts are critical to understand in order to learn Haskell, and can be gleaned from the first chapter of the [Haskell Book](http://haskellbook.com/) which uses Lambda Calculus to explain them. My feeling is that this can scare people away, and that while I certainly advocate reading the chapter and doing the exercises (which are actually fun!) I want to provide explanations for both non-programmers and for programmers too - hopefully engaging a wider audience. 
+These concepts are critical to understand in order to learn Haskell, and can be gleaned from the first chapter of the [Haskell Book](http://haskellbook.com/) which uses Lambda Calculus to explain them. My feeling is that this can scare people away, and that while I certainly advocate reading the chapter and doing the exercises (which are actually fun!) I want to provide explanations for both non-programmers and for programmers too - without any mathematical notation - hopefully engaging a wider audience, and sneaking the mathematics in.
 
 # For non-programmers
 
-"Currying" and "partial application" are just a couple of many terms that you'll need to get used to; it's best to face up to this now: computer science and maths hold many concepts that don't directly relate to the real world, so while we might be able to provide analogies using real world examples, the concepts themselves don't have a normal name we can easily use so we end up with new names - which makes more sense than re-using inappropriate names; that would get confusing. So brace yourself for that, write the weird names down, and write down what they mean to you - expecting to alter them as you go and realise that you may have been subtly wrong (I speak from experience!)
+"Currying" and "partial application" are just a couple of many terms that you'll need to get used to; it's best to face up to this now: computer science and mathematics hold many concepts that don't directly relate to the real world, so while we might be able to provide analogies using real world examples, the concepts themselves don't have a normal name we can easily use so we end up with new names - which makes more sense than re-using inappropriate names; that would get confusing. So brace yourself for that, write the weird names down, and write down what they mean to you - expecting to alter them as you go and realise that you may have been subtly wrong (I speak from experience!)
 
 So on with the definitions:
 
@@ -12,7 +12,7 @@ So on with the definitions:
 
 There are many ways in which this analogy breaks down, so you'll just have to suspend disbelief and go with it!
 
-Now we need to start using another word: "function" - it's used in a maths sense where we consider it a machine into which we put things and it produces something out of the other end, if the things we put in are called "inputs" and the thing we get out is called an "output" then we say: the output is a function of its inputs.
+Now we need to start using another word: "function" - it's used in a mathematical sense where we consider it a machine into which we put things and it produces something out of the other end, if the things we put in are called "inputs" and the thing we get out is called an "output" then we say: the output is a function of its inputs.
 
 In the analogy I'm saying (in mathsy terms) that curry-the-food is a function of its ingredients, and that we can keep adding these ingredients as we have them available.
 
