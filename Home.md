@@ -1,3 +1,3 @@
-We completed our reading of the Haskell Book and have since moved on to studying bits and pieces that interest us all.
+Intro published to http://lazymanc.net
 
-See the pages listing to the right ->
+For info on specific topics see the pages listing to the right ->
